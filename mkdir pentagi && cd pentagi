@@ -1,1 +1,12 @@
+curl -o .env https://raw.githubusercontent.com/vxcontrol/pentagi/master/.env.example
+# Required: At least one of these LLM providers
+OPEN_AI_KEY=your_openai_key
+ANTHROPIC_API_KEY=your_anthropic_key
 
+# Optional: Additional search capabilities
+GOOGLE_API_KEY=your_google_key
+GOOGLE_CX_KEY=your_google_cx
+TAVILY_API_KEY=your_tavily_key
+TRAVERSAAL_API_KEY=your_traversaal_key
+curl -O https://raw.githubusercontent.com/vxcontrol/pentagi/master/docker-compose.yml
+docker compose up -d
